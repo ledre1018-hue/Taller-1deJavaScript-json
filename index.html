@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller de Objetos y Arreglos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="contenedor">
+    <h1>Gestión de Empleados</h1>
+    <p>Practica objetos, arreglos, JSON.stringify() e indexOf()/find().</p>
+
+    <div class="campo">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" placeholder="Ej: Juan">
+    </div>
+
+    <div class="campo">
+      <label for="apellido">Apellido:</label>
+      <input type="text" id="apellido" placeholder="Ej: Pérez">
+    </div>
+
+    <button id="btnAgregar">Agregar empleado</button>
+
+    <p id="mensaje"></p>
+
+    <h2>Lista de empleados</h2>
+    <ul id="listaVisual"></ul>
+
+    <div class="acciones">
+      <button id="btnJSON">Ver lista como JSON</button>
+      <button id="btnLimpiarJSON">Limpiar JSON</button>
+    </div>
+
+    <pre id="resultadoJSON"></pre>
+
+    <h2>Buscar empleado</h2>
+    <div class="campo">
+      <label for="busqueda">Nombre a buscar:</label>
+      <input type="text" id="busqueda" placeholder="Ej: Ana">
+    </div>
+    <button id="btnBuscar">Buscar</button>
+    <p id="resultadoBusqueda"></p>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
